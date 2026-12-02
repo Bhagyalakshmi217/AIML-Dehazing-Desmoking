@@ -258,6 +258,3 @@ By integrating image dehazing, desmoking, and video-based person detection into 
 
 **Programming Language:** Python
 
----
-
-*Developed as an academic project to demonstrate the practical application of deep learning and computer vision techniques for image restoration and automated video analysis.*
